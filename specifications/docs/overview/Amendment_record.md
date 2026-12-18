@@ -22,7 +22,7 @@
     <tr>
         <td>5.14</td>
         <td><a href="https://specifications.openehr.org/tickets/SPECPR-392" target="_blank" rel="noopener">SPECPR-392</a>:
-            Use a reverse domain name (<code>org.example.ehr1</code>) as the <code>creating_system_id</code> in the <code>OBJECT_VERSION_ID</code> examples, instead of the server host name; fix a single-colon version uid example</td>
+            Use a reverse domain name (<code>org.example.ehr1</code>) as the <code>creating_system_id</code> in the <code>OBJECT_VERSION_ID</code> examples, instead of the server host name; fix a single-colon version uid example and an unterminated <code>ETag</code> example</td>
         <td>J Zeilstra, S Kohler</td>
         <td>18 Dec 2026</td>
     </tr>

@@ -32,7 +32,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 [source,json]
 ----
 {
-  "conformance-ehrbase.de.v0/_uid": "6e3a9506-b81c-4d74-a37f-1464fb7106b2::ehrbase.org::1",
+  "conformance-ehrbase.de.v0/_uid": "6e3a9506-b81c-4d74-a37f-1464fb7106b2::org.example.ehr1::1",
   "conformance-ehrbase.de.v0/language|code": "en",
   "conformance-ehrbase.de.v0/language|terminology": "ISO_639-1",
   "conformance-ehrbase.de.v0/territory|code": "US",

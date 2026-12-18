@@ -545,7 +545,7 @@ tags:
       - the request is made to an openEHR API (of version `v1`), located at `https://openEHRSys.example.com`.
 
       > NOTE: Since [RM Release 1.0.4](https://specifications.openehr.org/releases/RM/Release-1.0.4) it is strongly recommended that the inherited `uid` attribute in COMPOSITION objects be populated using the `uid` copied from the enclosing VERSION object.
-        For example, if an ORIGINAL_VERSION.uid is `87284370-2D4B-4e3d-A3F3-F303D2F4F34B::uk.nhs.ehr1::2`, then this value should be copied to the COMPOSITION.uid attribute.
+        For example, if an ORIGINAL_VERSION.uid is `87284370-2D4B-4e3d-A3F3-F303D2F4F34B::org.example.ehr1::2`, then this value should be copied to the COMPOSITION.uid attribute.
         See [Levels of identification](https://specifications.openehr.org/releases/BASE/latest/architecture_overview.html#\_levels_of_identification) section of Architecture Overview for more details.
 
       ## Multiple identifiers for the same resource
@@ -707,7 +707,7 @@ tags:
           <tr>
               <td>5.14</td>
               <td><a href="https://specifications.openehr.org/tickets/SPECPR-392" target="_blank" rel="noopener">SPECPR-392</a>:
-                  Use a reverse domain name (<code>org.example.ehr1</code>) as the <code>creating_system_id</code> in the <code>OBJECT_VERSION_ID</code> examples, instead of the server host name; fix a single-colon version uid example</td>
+                  Use a reverse domain name (<code>org.example.ehr1</code>) as the <code>creating_system_id</code> in the <code>OBJECT_VERSION_ID</code> examples, instead of the server host name; fix a single-colon version uid example and an unterminated <code>ETag</code> example</td>
               <td>J Zeilstra, S Kohler</td>
               <td>18 Dec 2026</td>
           </tr>
