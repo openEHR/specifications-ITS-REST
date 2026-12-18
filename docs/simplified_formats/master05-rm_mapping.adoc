@@ -320,10 +320,10 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | yes
 |
 
-| `/_expiry_time`
+| `/expiry_time`
 | <<DV_DATE_TIME,DV_DATE_TIME>>
 | expiry_time
-| Yes
+| no
 |
 
 | `/_wf_definition`
