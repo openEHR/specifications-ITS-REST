@@ -2393,6 +2393,24 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | no
 |
 
+| `\|precision`
+| Integer
+| precision
+| no
+| Number of decimal places to which `\|magnitude` is expressed. Value `0` implies integral; `-1` implies no limit.
+
+| `\|units_system`
+| String
+| units_system
+| no
+|
+
+| `\|units_display_name`
+| String
+| units_display_name
+| no
+|
+
 | `/_normal_range`
 | <<DV_INTERVAL,DV_INTERVAL>> <DV_QUANTITY>
 | normal_range
