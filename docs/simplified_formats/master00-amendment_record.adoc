@@ -9,6 +9,12 @@
 |S Iancu
 |[[latest_issue_date]]18 Dec 2026
 
+|1.2.2
+|{spec_tickets}/SPECPR-526[SPECPR-526^]. Corrected FLAT types, RM paths and notes in the RM mappings (`DV_QUANTITY`, PARTY `\|id_scheme`, `REFERENCE_RANGE`, `DV_MULTIMEDIA`, `DV_INTERVAL`, `other_reference_ranges`, `\|normal_status`); added the missing `DV_QUANTITY` rows; fixed the `LINK` and `\|raw` examples. The `DV_QUANTITY` suffix is `\|units`, with `\|unit` as a deprecated alias.
+|S Kohler, +
+S Iancu
+|18 Dec 2026
+
 |1.2.1
 |{spec_tickets}/SPECPR-392[SPECPR-392^]. Use a reverse domain name (`org.example.ehr1`) as the `creating_system_id` in the version uid examples.
 |J Zeilstra, +
