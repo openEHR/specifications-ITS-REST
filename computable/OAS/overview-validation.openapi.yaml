@@ -705,6 +705,13 @@ tags:
               <th colspan="4"><a href="https://specifications.openehr.org/releases/ITS-REST/latest" target="_blank" rel="noopener">Release-1.2.0</a></th>
           </tr>
           <tr>
+              <td>5.15</td>
+              <td><a href="https://specifications.openehr.org/tickets/SPECRM-134" target="_blank" rel="noopener">SPECRM-134</a>:
+                  Make <code>ROLE.performer</code> optional in the Demographic API schema, following RM 1.2.0, so that a <code>ROLE</code> without a performer (a shared role) can be created and updated</td>
+              <td>S Iancu</td>
+              <td>18 Dec 2026</td>
+          </tr>
+          <tr>
               <td>5.14</td>
               <td><a href="https://specifications.openehr.org/tickets/SPECPR-392" target="_blank" rel="noopener">SPECPR-392</a>:
                   Use a reverse domain name (<code>org.example.ehr1</code>) as the <code>creating_system_id</code> in the <code>OBJECT_VERSION_ID</code> examples, instead of the server host name; fix a single-colon version uid example and an unterminated <code>ETag</code> example</td>
