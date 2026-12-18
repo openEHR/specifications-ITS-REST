@@ -664,7 +664,7 @@ This feature allows incorporating fully-formed openEHR Reference Model (RM) obje
   "vital_signs/blood_pressure:0/any_event:0/systolic|raw": {
     "_type": "DV_QUANTITY",
     "magnitude": 120,
-    "unit": "mm[Hg]"
+    "units": "mm[Hg]"
   }
 }
 ----
