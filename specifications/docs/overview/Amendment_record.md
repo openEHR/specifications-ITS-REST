@@ -20,6 +20,13 @@
         <th colspan="4"><a href="https://specifications.openehr.org/releases/ITS-REST/latest" target="_blank" rel="noopener">Release-1.2.0</a></th>
     </tr>
     <tr>
+        <td>5.13</td>
+        <td><a href="https://specifications.openehr.org/tickets/SPECPR-488" target="_blank" rel="noopener">SPECPR-488</a>:
+            Fix the Simplified Formats links in the CONTRIBUTION create/get descriptions; fix the "PAttern" typo in the <code>concept</code> query parameter; state that the <code>openehr-item-tag</code> headers do not apply to FOLDER</td>
+        <td>A Vidrean, S Kohler</td>
+        <td>18 Dec 2026</td>
+    </tr>
+    <tr>
         <td>5.12</td>
         <td><a href="https://specifications.openehr.org/tickets/SPECPR-470" target="_blank" rel="noopener">SPECPR-470</a>:
             Add property descriptions to the System API <code>Options</code> response schema (<code>solution</code>, <code>solution_version</code>, <code>vendor</code>, <code>restapi_specs_version</code>, <code>conformance_profile</code>, <code>endpoints</code>); the descriptions contributed in PR #112 had only been applied to the generated file and were lost on rebundling</td>
