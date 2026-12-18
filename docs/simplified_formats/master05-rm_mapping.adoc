@@ -2172,7 +2172,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_ORDINAL>
-| `other_reference_ranges`
+| other_reference_ranges
 | no
 |
 |===
@@ -2419,7 +2419,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_QUANTITY>
-| `other_reference_ranges`
+| other_reference_ranges
 | no
 |
 |===
@@ -2539,7 +2539,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_PROPORTION>
-| `other_reference_ranges`
+| other_reference_ranges
 | no
 |
 |===
@@ -2617,7 +2617,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_COUNT>
-| `other_reference_ranges`
+| other_reference_ranges
 | no
 |
 |===
@@ -2688,7 +2688,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_DATE>
-| `other_reference_ranges`
+| other_reference_ranges
 | no
 |
 |===
@@ -2760,7 +2760,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_DATE_TIME>
-| `other_reference_ranges`
+| other_reference_ranges
 | no
 |
 |===
@@ -2831,7 +2831,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_TIME>
-| `other_reference_ranges`
+| other_reference_ranges
 | no
 |
 |===
@@ -2910,7 +2910,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_DURATION>
-| `other_reference_ranges`
+| other_reference_ranges
 | no
 |
 |===
