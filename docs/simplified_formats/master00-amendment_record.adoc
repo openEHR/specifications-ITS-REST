@@ -5,8 +5,9 @@
 |Issue|Details|Raiser|Completed
 
 |[[latest_issue]]1.2.2
-|{spec_tickets}/SPECPR-526[SPECPR-526^]. Corrected FLAT types of `DV_QUANTITY` `\|magnitude` / `\|unit` and PARTY `\|id_scheme`; fixed `REFERENCE_RANGE` `/meaning` row, `\|normal_status` terminology notes (`openehr_normal_statuses`) and the `LINK` example in Basic Concepts.
-|S Kohler
+|{spec_tickets}/SPECPR-526[SPECPR-526^]. Corrected FLAT types, RM paths and notes in the RM mappings (`DV_QUANTITY`, PARTY `\|id_scheme`, `REFERENCE_RANGE`, `DV_MULTIMEDIA`, `DV_INTERVAL`, `other_reference_ranges`, `\|normal_status`); added the missing `DV_QUANTITY` rows; fixed the `LINK` and `\|raw` examples. The `DV_QUANTITY` suffix is `\|units`, with `\|unit` as a deprecated alias.
+|S Kohler, +
+S Iancu
 |[[latest_issue_date]]18 Dec 2026
 
 |1.2.1
