@@ -554,6 +554,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
   "conformance-ehrbase.de.v0/conformance_section/conformance_evaluation/_work_flow_id|namespace": "HOSPITAL-NS",
   "conformance-ehrbase.de.v0/conformance_section/conformance_evaluation/_work_flow_id|id": "335645",
   "conformance-ehrbase.de.v0/conformance_section/conformance_evaluation/_work_flow_id|id_scheme": "HOSPITAL-NS",
+  "conformance-ehrbase.de.v0/conformance_section/conformance_evaluation/_time_asserted": "2021-12-21T16:02:58.0094262+01:00",
   "conformance-ehrbase.de.v0/conformance_section/conformance_evaluation/_uid":"9fcc1c70-9349-444d-b9cb-8fa817697f5e",
   "conformance-ehrbase.de.v0/conformance_section/conformance_evaluation/_link:0|type": "problem",
   "conformance-ehrbase.de.v0/conformance_section/conformance_evaluation/_link:0|meaning": "problem related note",
@@ -588,6 +589,12 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | subject
 | no
 | will be set to PARTY_SELF if not explicitly set
+
+| `/_time_asserted`
+| <<DV_DATE_TIME,DV_DATE_TIME>>
+| time_asserted
+| no
+| not set unless given; no `ctx/` default
 
 | `/_guideline_id`
 | <<OBJECT_REF,OBJECT_REF>>
