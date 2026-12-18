@@ -3199,7 +3199,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `\|lower_unbounded`
 | BOOLEAN
-| `\|lower_unbounded`
+| lower_unbounded
 | no
 | defaults to false. only in output if true
 
