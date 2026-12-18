@@ -348,7 +348,7 @@ The following example shows a simple body temperature observation in canonical o
   "archetype_node_id": "openEHR-EHR-COMPOSITION.encounter.v1",
   "uid": {
     "_type": "OBJECT_VERSION_ID",
-    "value": "8073f453-8095-44e6-8077-798609b32a2f::local.ehrbase.org::1"
+    "value": "8073f453-8095-44e6-8077-798609b32a2f::org.example.ehr1::1"
   }
 }
 ----
@@ -456,7 +456,7 @@ All nested objects are flattened into a single level using path separators.
   "blood_pressure_demo.v0/territory|terminology": "ISO_3166-1",
   "blood_pressure_demo.v0/territory|code": "DE",
   "blood_pressure_demo.v0/composer|name": "Max Mustermann",
-  "blood_pressure_demo.v0/_uid": "8073f453-8095-44e6-8077-798609b32a2f::local.ehrbase.org::1"
+  "blood_pressure_demo.v0/_uid": "8073f453-8095-44e6-8077-798609b32a2f::org.example.ehr1::1"
 }
 --------
 
@@ -542,7 +542,7 @@ An example is shown below.
     "composer": [ {
       "|name": "Max Mustermann"
     } ],
-    "_uid": [ "8073f453-8095-44e6-8077-798609b32a2f::local.ehrbase.org::1" ]
+    "_uid": [ "8073f453-8095-44e6-8077-798609b32a2f::org.example.ehr1::1" ]
   }
 }
 --------
