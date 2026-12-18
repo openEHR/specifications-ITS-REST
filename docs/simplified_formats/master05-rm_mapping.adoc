@@ -2172,7 +2172,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_ORDINAL>
-| `_other_reference_ranges`
+| `other_reference_ranges`
 | no
 |
 |===
@@ -2401,7 +2401,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_QUANTITY>
-| `_other_reference_ranges`
+| `other_reference_ranges`
 | no
 |
 |===
@@ -2521,7 +2521,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_PROPORTION>
-| `_other_reference_ranges`
+| `other_reference_ranges`
 | no
 |
 |===
@@ -2599,7 +2599,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_COUNT>
-| `_other_reference_ranges`
+| `other_reference_ranges`
 | no
 |
 |===
@@ -2670,7 +2670,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_DATE>
-| `_other_reference_ranges`
+| `other_reference_ranges`
 | no
 |
 |===
@@ -2742,7 +2742,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_DATE_TIME>
-| `_other_reference_ranges`
+| `other_reference_ranges`
 | no
 |
 |===
@@ -2813,7 +2813,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_TIME>
-| `_other_reference_ranges`
+| `other_reference_ranges`
 | no
 |
 |===
@@ -2892,7 +2892,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 
 | `/_other_reference_ranges:i`
 | <<REFERENCE_RANGE,REFERENCE_RANGE>> <DV_DURATION>
-| `_other_reference_ranges`
+| `other_reference_ranges`
 | no
 |
 |===
