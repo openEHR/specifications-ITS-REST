@@ -1659,7 +1659,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 |
 
 | `\|id_scheme`
-| Integer
+| String
 | external_ref.id.scheme
 | no
 |
@@ -1718,7 +1718,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 |
 
 | `\|id_scheme`
-| Integer
+| String
 | external_ref.id.scheme
 | no
 |
@@ -1789,7 +1789,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 |
 
 | `\|id_scheme`
-| Integer
+| String
 | external_ref.id.scheme
 | no
 |
@@ -2358,13 +2358,13 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | Note
 
 | `\|magnitude`
-| String
+| Real
 | magnitude
 | yes
 |
 
 | `\|unit`
-| Real
+| String
 | unit
 | yes
 |
@@ -2379,7 +2379,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | String
 | normal_status.code_string
 | no
-| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr`.
+| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr_normal_statuses`.
 
 | `\|accuracy`
 | Real
@@ -2511,7 +2511,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | String
 | normal_status.code_string
 | no
-| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr`.
+| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr_normal_statuses`.
 
 | `/_normal_range`
 | <<DV_INTERVAL,DV_INTERVAL>> <DV_PROPORTION>
@@ -2577,7 +2577,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | String
 | normal_status.code_string
 | no
-| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr`.
+| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr_normal_statuses`.
 
 | `\|accuracy`
 | Real
@@ -2660,7 +2660,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | String
 | normal_status.code_string
 | no
-| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr`.
+| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr_normal_statuses`.
 
 | `/_normal_range`
 | <<DV_INTERVAL,DV_INTERVAL>> <DV_DATE>
@@ -2732,7 +2732,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | String
 | normal_status.code_string
 | no
-| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr`.
+| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr_normal_statuses`.
 
 | `/_normal_range`
 | <<DV_INTERVAL,DV_INTERVAL>> <DV_DATE_TIME>
@@ -2803,7 +2803,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | String
 | normal_status.code_string
 | no
-| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr`.
+| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr_normal_statuses`.
 
 | `/_normal_range`
 | <<DV_INTERVAL,DV_INTERVAL>> <DV_TIME>
@@ -2882,7 +2882,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | String
 | normal_status.code_string
 | no
-| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr`.
+| ValueSet `normal_statuses` (codes `HHH`, `HH`, `H`, `N`, `L`, `LL`, `LLL`). The FLAT carries only the `code_string`; the underlying `CODE_PHRASE` terminology is implicitly `openehr_normal_statuses`.
 
 | `/_normal_range`
 | <<DV_INTERVAL,DV_INTERVAL>> <DV_DURATION>
@@ -2977,7 +2977,7 @@ See RM specification of the https://specifications.openehr.org/releases/RM/lates
 | no
 | defaults to true
 
-| \meaning
+| `/meaning`
 | <<DV_TEXT,DV_TEXT>>
 | meaning
 | yes
