@@ -20,10 +20,17 @@
         <th colspan="4"><a href="https://specifications.openehr.org/releases/ITS-REST/latest" target="_blank" rel="noopener">Release-1.2.0</a></th>
     </tr>
     <tr>
-        <td>5.11</td>
+        <td>5.12</td>
         <td><a href="https://specifications.openehr.org/tickets/SPECPR-470" target="_blank" rel="noopener">SPECPR-470</a>:
             Add property descriptions to the System API <code>Options</code> response schema (<code>solution</code>, <code>solution_version</code>, <code>vendor</code>, <code>restapi_specs_version</code>, <code>conformance_profile</code>, <code>endpoints</code>); the descriptions contributed in PR #112 had only been applied to the generated file and were lost on rebundling</td>
         <td>J Holslag, S Kohler</td>
+        <td>18 Dec 2026</td>
+    </tr>
+    <tr>
+        <td>5.11</td>
+        <td><a href="https://specifications.openehr.org/tickets/SPECPR-305" target="_blank" rel="noopener">SPECPR-305</a>:
+            Specify the default <code>change_type</code> and <code>lifecycle_state</code> applied by the server when a direct <code>POST</code>, <code>PUT</code> or <code>DELETE</code> commit carries no <code>openehr-audit-details</code> / <code>openehr-version</code> header, and which change types are reserved for the CONTRIBUTION endpoint</td>
+        <td>P Pazos, S Kohler</td>
         <td>16 Oct 2026</td>
     </tr>
     <tr>
